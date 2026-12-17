@@ -2,7 +2,7 @@
 
 
 #ssid = "Rechnernetze"
-#password ="rnFIW625"
+#password ="********"
 
 
 # Complete project details at https://RandomNerdTutorials.com/micropython-programming-with-esp32-and-esp8266/
