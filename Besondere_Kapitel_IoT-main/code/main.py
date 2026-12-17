@@ -10,7 +10,7 @@ from simple import MQTTClient
 from fan import Fan
 
 ssid = 'Rechnernetze'
-password = 'rnFIW625'
+#password = '********'
 
 
 mqtt_server = 'broker.f4.htw-berlin.de'
